@@ -6,8 +6,8 @@ Hier folgt eine Übersicht über alle von uns für gut befundenen Skripte. Sofer
 
 |Name|Beschreibung|Link|KI-Fähigkeiten|Geeignet für|Templates möglich?|Spawn-System|
 |----|------------|----|--------------|------------|------------------|------------|
-|T8U| | http://hummelhummel-ag.de/wordpress/|
+|T8U| | [Link](http://hummelhummel-ag.de/wordpress/)|
 |UPSMON|
 |UPS|
 |EOS|
-|AI Spawn Script Pack| | https://forums.bistudio.com/topic/155690-ai-spawn-script-pack/ |
+|AI Spawn Script Pack| | [Link](https://forums.bistudio.com/topic/155690-ai-spawn-script-pack/) |
