@@ -4,8 +4,8 @@ Diese Seite beschäftigt sich mit allen Möglichkeiten, KI zu spawnen oder ihr V
 ## Übersicht Spawn-Skripte
 Hier folgt eine Übersicht über alle von uns für gut befundenen Skripte. Sofern verfügbar, gibt es einen Link auf die Ressource und das Skript im Skript-Ordner.
 
-|Name|Beschreibung|Link|KI-Fähigkeiten|Templates möglich?|Spawn-System|
-|----|------------|----|--------------|------------------|------------|
+|Name|Beschreibung|Link|KI-Fähigkeiten|Geeignet für|Templates möglich?|Spawn-System|
+|----|------------|----|--------------|------------|------------------|------------|
 |T8U|
 |UPSMON|
 |UPS|
