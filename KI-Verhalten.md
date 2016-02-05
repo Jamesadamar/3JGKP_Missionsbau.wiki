@@ -6,3 +6,8 @@ Hier folgt eine Übersicht über alle von uns für gut befundenen Skripte. Sofer
 
 |Name|Beschreibung|Link|KI-Fähigkeiten|Templates möglich?|Spawn-System|
 |----|------------|----|--------------|------------------|------------|
+|T8U|
+|UPSMON|
+|UPS|
+|EOS|
+|AI Spawn Scripts|
