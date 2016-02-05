@@ -8,6 +8,6 @@ Hier folgt eine Übersicht über alle von uns für gut befundenen Skripte. Sofer
 |----|------------|----|--------------|------------|------------------|------------|
 |T8U| | [Link](http://hummelhummel-ag.de/wordpress/)| | | Ja, aber mit Classnames. Schreibe ein Skript dafür. | |
 |UPSMON|
-|UPS|
+|UPS| | [Link](http://kronzky.info/ups/) |
 |EOS|
 |AISSP| | [Link](https://forums.bistudio.com/topic/155690-ai-spawn-script-pack/) |
