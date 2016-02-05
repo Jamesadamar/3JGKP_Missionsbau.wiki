@@ -6,7 +6,7 @@ Hier folgt eine Übersicht über alle von uns für gut befundenen Skripte. Sofer
 
 |Name|Beschreibung|Link|KI-Fähigkeiten|Geeignet für|Templates möglich?|Spawn-System|
 |----|------------|----|--------------|------------|------------------|------------|
-|T8U| | [Link](http://hummelhummel-ag.de/wordpress/)|
+|T8U| | [Link](http://hummelhummel-ag.de/wordpress/)| | | Ja, aber mit Classnames. Schreibe ein Skript dafür. | |
 |UPSMON|
 |UPS|
 |EOS|
