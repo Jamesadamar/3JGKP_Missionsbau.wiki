@@ -10,4 +10,4 @@ Hier folgt eine Übersicht über alle von uns für gut befundenen Skripte. Sofer
 |UPSMON|
 |UPS|
 |EOS|
-|AI Spawn Scripts|
+|AI Spawn Script Pack| | https://forums.bistudio.com/topic/155690-ai-spawn-script-pack/ |
